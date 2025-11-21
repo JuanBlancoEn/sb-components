@@ -25,12 +25,17 @@ interface Props {
     *Text Color
     */
     fontColor?: string;
+
+    /** 
+    *Background Color
+    */
+    backgroundColor?: string;
 }
 
 
-export const MyLabel = ({label, size = 'normal', allCaps= false, color, fontColor='#ddd'}: Props) => {
+export const MyLabel = ({label, size = 'normal', allCaps= false, color, fontColor, backgroundColor = 'transparent'}: Props) => {
   return (
-    <span className={`${size} ${color}`} style={{color: fontColor}}>{allCaps? label.toUpperCase() : label}</span>
+    <span className={`${size} ${color}`} style={{color: fontColor, backgroundColor}}>{allCaps? label.toUpperCase() : label}</span>
   )
 }
 

@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import MyLabel from "../components/MyLabel";
+import '../components/MyLabel.css';
 
 
 const meta = {
@@ -25,16 +26,36 @@ export const Basic: Story = {
 }
 export const AllCaps: Story = {
     args: {
-        label: 'All Caps label'
+        label: 'All Caps label',
+        allCaps: true
     }
 }
 export const Secondary: Story = {
     args: {
-        label: 'Secondary label'
+        label: 'Secondary label',
+        size: 'normal',
+        color: 'text-secondary'
     }
 }
-export const CustomColor: Story = {
+export const Tertiary: Story = {
     args: {
-        label: 'Custom Color label'
+        label: 'Tertiary label',
+        size: 'normal',
+        color: 'text-tertiary'
+    }
+}
+export const CustomFontColor: Story = {
+    args: {
+        label: 'Custom font color label',
+        size: 'h1',
+        fontColor: '#5517ac'
+    }
+}
+export const CustomBackgroundColor: Story = {
+    args: {
+        label: 'Custom background color label',
+        size: 'h1',
+        fontColor: 'white',
+        backgroundColor: 'black'
     }
 }
